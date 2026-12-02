@@ -1,0 +1,11 @@
+# robots.txt for MediaPulse landing
+
+User-agent: *
+Allow: /
+
+# If you want to block any paths, add lines like:
+# Disallow: /api/
+
+# Sitemap location (update the domain)
+Sitemap: https://mediapulse.hyperjump.tech/sitemap.xml
+# Host: https://mediapulse.hyperjump.tech/
